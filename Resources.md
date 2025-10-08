@@ -1,4 +1,4 @@
-> References - [Performance](https://github.com/user-attachments/files/22690677/perf.pdf)
+> References - [Performance](https://kris-jusiak.github.io/talks/cppcon-2025/#/0/1)
 
 - Manuals
   - Intel - https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html
@@ -34,7 +34,7 @@
   - High-Precision Branch Target Injection Attacks Exploiting the Indirect Branch Predictor - https://indirector.cpusec.org
   - A CPU research kernel with minimal noise for cycle-by-cycle micro-architectural introspection - https://gamozolabs.github.io/metrology/2019/08/19/sushi_roll.html
   - A Top-Down method for performance analysis and counters architecture - https://www.researchgate.net/publication/269302126_A_Top-Down_method_for_performance_analysis_and_counters_architecture
-  
+
 - Metrics
   - Latency, Throughput, and Port Usage Information - https://uops.info
   - Latency, Memory Latency and CPUID dumps - http://instlatx64.atw.hu
@@ -107,17 +107,17 @@
   - ```sh
     # System topology (apt install hwloc)
     lstopo # lstopo-no-graphics
-    
+
     # CPU info (apt install util-linux)
     lscpu | grep -E ^CPU|^Model|^Core|^Socket|^Thread
-    
+
     # Cache info
     lscpu | grep cache
     getconf -a | grep CACHE_LINESIZE
-    
+
     # Numa nodes
     lscpu | grep -E ^NUMA
-    
+
     # Huge pages
     cat /proc/meminfo | grep -i huge
     ```
@@ -139,7 +139,7 @@
   - Computer, Enhance! - https://www.computerenhance.com
   - Low Latency Trading Insights - https://lucisqr.substack.com
   - The Linux Kernel - https://www.kernel.org/doc/html/latest/index.html
-  - `perf-probe` - https://www.man7.org/linux/man-pages/man1/perf-probe.1.html     
+  - `perf-probe` - https://www.man7.org/linux/man-pages/man1/perf-probe.1.html
   - `gcc` Optimization - https://wiki.gentoo.org/wiki/GCC_optimization
   - `gcc` Assembler Syntax - https://www.felixcloutier.com/documents/gcc-asm
   - `llvm` Scheduling Models - https://github.com/llvm/llvm-project/tree/main/llvm/lib/Target
@@ -367,7 +367,7 @@
   - perfetto - https://perfetto.dev [^1]
   - speedscope - https://github.com/jlfwong/speedscope [^1]
   - jupyter - https://jupyter.org
- 
+
 - Optimizers
   - clang-pgo - https://clang.llvm.org/docs/UsersManual.html#profile-guided-optimization
   - gcc-pgo - https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html
