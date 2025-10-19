@@ -104,6 +104,7 @@
   - Bit Twiddling Hacks - https://graphics.stanford.edu/~seander/bithacks.html
   - C/C++11 mappings to processors - https://www.cl.cam.ac.uk/~pes20/cpp/cpp0xmappings.html
   - ELF Format - https://gist.github.com/x0nu11byt3/bcb35c3de461e5fb66173071a2379779
+  - `fpatchable-function-entry` - https://github.com/google/orbit/wiki/Support-for-dynamically-instrumenting-hotpachable-functions
   - ```sh
     # System topology (apt install hwloc)
     lstopo # lstopo-no-graphics
