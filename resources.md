@@ -107,7 +107,7 @@
   - Bit Twiddling Hacks - https://graphics.stanford.edu/~seander/bithacks.html
   - C/C++11 mappings to processors - https://www.cl.cam.ac.uk/~pes20/cpp/cpp0xmappings.html
   - ELF Format - https://gist.github.com/x0nu11byt3/bcb35c3de461e5fb66173071a2379779
-  - `fpatchable-function-entry` - https://github.com/google/orbit/wiki/Support-for-dynamically-instrumenting-hotpachable-functions
+  - hotpachable functions - https://github.com/google/orbit/wiki/Support-for-dynamically-instrumenting-hotpachable-functions
   - ```sh
     # System topology (apt install hwloc)
     lstopo # lstopo-no-graphics
@@ -194,7 +194,7 @@
   - Mastering C++ with Google Benchmark - https://ashvardanian.com/posts/google-benchmark
   - Learning to Write Less Slow C, C++, and Assembly Code - https://github.com/ashvardanian/less_slow.cpp
   - Hunting a NUMA Performance Bug - https://www.scylladb.com/2021/09/28/hunting-a-numa-performance-bug
-  - Error speed benchmarking - https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1886r0.html#happy_path_analysis
+  - Error speed benchmarking - https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1886r0.html
   - Performance Roulette: The Luck of Code Alignment - https://www.bazhenov.me/posts/2024-02-performance-roulette
   - Bits Of Architecture - https://github.com/CoffeeBeforeArch/bits_of_architecture
 
