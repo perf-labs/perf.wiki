@@ -193,7 +193,8 @@
   - Performance Tuning - https://github.com/NAThompson/performance_tuning_tutorial
   - Mastering C++ with Google Benchmark - https://ashvardanian.com/posts/google-benchmark
   - Learning to Write Less Slow C, C++, and Assembly Code - https://github.com/ashvardanian/less_slow.cpp
-  - Hunting a NUMA Performance Bug - https://www.scylladb.com/2021/09/28/hunting-a-numa-performance-bug/
+  - Hunting a NUMA Performance Bug - https://www.scylladb.com/2021/09/28/hunting-a-numa-performance-bug
+  - Error speed benchmarking - https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1886r0.html#happy_path_analysis
   - Performance Roulette: The Luck of Code Alignment - https://www.bazhenov.me/posts/2024-02-performance-roulette
   - Bits Of Architecture - https://github.com/CoffeeBeforeArch/bits_of_architecture
 
