@@ -135,6 +135,7 @@
   - CPU-World - https://www.cpu-world.com/index.html
   - Real World Tech - https://www.realworldtech.com
   - Tom`s Hardware - https://www.tomshardware.com
+  - Wccftech - https://wccftech.com/topic/hardware/
   - Phoronix - https://www.phoronix.com
   - `comp.lang.asm.x86` - https://groups.google.com/g/comp.lang.asm.x86
   - C++ Links - https://github.com/MattPD/cpplinks
