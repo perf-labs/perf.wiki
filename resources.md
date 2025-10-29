@@ -209,8 +209,11 @@
   - CPU Benchmarks - https://curiouscoding.nl/posts/cpu-benchmarks
   - 7-Zip LZMA Benchmark - https://www.7-cpu.com
 
+- Courses
+
 - Videos
   - Computer Architecture - Onur Mutlu - https://www.youtube.com/@OnurMutluLectures
+  - Performance Engineering of Software Systems - https://www.youtube.com/playlist?list=PLUl4u3cNGP63VIBQVWguXxZZi0566y7Wf , https://ocw.mit.edu/courses/6-172-performance-engineering-of-software-systems-fall-2018
   - Computer, Enhance - Casey Muratori - https://www.youtube.com/@MollyRocket
   - Assembly - Creel - https://www.youtube.com/c/WhatsACreel
   - CSE142 - Prof Usagi - https://www.youtube.com/@ProfUsagi
