@@ -38,6 +38,7 @@
   - There’s plenty of room at the Top: What will drive computer performance after Moore’s law? - https://www.science.org/doi/10.1126/science.aam9744
   - C++ Design Patterns for Low-latency Applications Including High-frequency Trading - https://arxiv.org/abs/2309.04259
   - Semi-static Conditions in Low-latency C++ for High Frequency Trading: Better than Branch Prediction Hints - https://arxiv.org/abs/2308.14185
+  - BHive: A Benchmark Suite and Measurement Framework for Validating x86-64 Basic Block Performance Models - https://adapt.cs.illinois.edu/papers/bhive.pdf
 
 - Metrics
   - Latency, Throughput, and Port Usage Information - https://uops.info
@@ -89,6 +90,7 @@
   - Micro Benchmarking - https://hpc-wiki.info/hpc/Micro_benchmarking
   - Recording Inferior’s Execution and Replaying It - https://sourceware.org/gdb/current/onlinedocs/gdb.html/Process-Record-and-Replay.html
   - Measuring Workloads With TopLev - https://github.com/andikleen/pmu-tools/wiki/toplev-manual
+  - Sushi Roll: A CPU research kernel with minimal noise for cycle-by-cycle micro-architectural introspection - https://gamozolabs.github.io/metrology/2019/08/19/sushi_roll.html
 
 - Guides
   - Low Latency Tuning Guide - https://rigtorp.se/low-latency-guide
@@ -202,14 +204,13 @@
 - Benchmarks
   - Open Benchmarking - https://openbenchmarking.org
   - Microbenchmarks - https://github.com/clamchowder/Microbenchmarks
+  - BHive - https://github.com/ithemal/bhive
   - Phoronix Test Suite - https://www.phoronix-test-suite.com
   - SPEC CPU Benchmark Suites - https://www.spec.org/cpu
   - CPU Benchmark - https://www.cpubenchmark.net
   - Geekbench Benchmark - https://browser.geekbench.com
   - CPU Benchmarks - https://curiouscoding.nl/posts/cpu-benchmarks
   - 7-Zip LZMA Benchmark - https://www.7-cpu.com
-
-- Courses
 
 - Videos
   - Computer Architecture - Onur Mutlu - https://www.youtube.com/@OnurMutluLectures
