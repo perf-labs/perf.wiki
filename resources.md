@@ -142,6 +142,7 @@
   - `comp.lang.asm.x86` - https://groups.google.com/g/comp.lang.asm.x86
   - C++ Links - https://github.com/MattPD/cpplinks
   - Awesome Performance C++ - https://github.com/fenbf/AwesomePerfCpp
+  - Awesome Programming Resources - https://github.com/HFTrader/awesome-programming-resources
   - Awesome Lock Free - https://github.com/rigtorp/awesome-lockfree
   - Awesome SIMD - https://github.com/awesome-simd/awesome-simd
   - Computer, Enhance! - https://www.computerenhance.com
