@@ -200,6 +200,7 @@
   - Learning to Write Less Slow C, C++, and Assembly Code - https://github.com/ashvardanian/less_slow.cpp
   - Hunting a NUMA Performance Bug - https://www.scylladb.com/2021/09/28/hunting-a-numa-performance-bug
   - Error Speed Benchmarking - https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/p1886r0.html
+  - Performance Hints - https://abseil.io/fast/hints.html#performance-hints
   - Performance Roulette: The Luck of Code Alignment - https://www.bazhenov.me/posts/2024-02-performance-roulette
   - Low-Latency Programming - https://github.com/0burak/imperial_hft
   - Bits Of Architecture - https://github.com/CoffeeBeforeArch/bits_of_architecture
@@ -348,7 +349,7 @@
   - Podcasts - https://signals-threads.simplecast.com, https://microarch.club, https://tlbh.it, https://twoscomplement.org
   - C++ Low Latency Group (SG14) - https://github.com/WG21-SG14/SG14
 
-> Tools
+> Tools - https://github.com/MattPD/cpplinks/blob/master/performance.tools.md
 
 - Benchmarking
   - google-benchmark - https://github.com/google/benchmark / https://quick-bench.com
