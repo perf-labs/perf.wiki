@@ -51,6 +51,8 @@
   - Top-Down Metrics - https://github.com/intel/perfmon/blob/main/TMA_Metrics-full.xlsx
   - Performance Monitoring Events - https://perfmon-events.intel.com
   - Performance Monitor Counters - https://www.amd.com/content/dam/amd/en/documents/epyc-technical-docs/programmer-references/58550-0.01.pdf
+
+- Info
   - Instruction Reference - https://www.felixcloutier.com/x86
   - Instruction Matrix - https://github.com/google/highway/blob/master/g3doc/instruction_matrix.pdf
   - Instruction Tables: Lists of instruction latencies, throughputs and micro-operation breakdowns for Intel, AMD and VIA CPUs - https://www.agner.org/optimize/instruction_tables.pdf
@@ -62,6 +64,7 @@
   - Intrinsics Cheatsheet - https://db.in.tum.de/~finis/x86-intrin-cheatsheet-v2.1.pdf
   - Cardyak’s Microarchitecture Cheatsheet - https://docs.google.com/spreadsheets/d/18ln8SKIGRK5_6NymgdB9oLbTJCFwx0iFI-vUs6WFyuE
   - Cardyak’s Microarchitecture diagrams - https://drive.google.com/drive/u/0/folders/1W4CIRKtNML74BKjSbXerRsIzAUk3ppSG
+  - x86docs - https://kib.kiev.ua/x86docs
   - Processor Information - https://sandpile.org
   - SIMD.info - https://simd.info
   - SIMD Instruction List - https://www.officedaytime.com/simd512e
