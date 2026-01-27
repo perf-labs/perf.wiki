@@ -159,6 +159,7 @@
   - `llvm` Optimization Passes - https://llvm.org/docs/Passes.html
   - `llvm` Vectorizers - https://llvm.org/docs/Vectorizers.html
   - `linux` Referencer - https://elixir.bootlin.com/linux
+  - `linux` pmu events - https://github.com/torvalds/linux/tree/master/tools/perf/pmu-events
 
 - Blogs
   - Agner Fog - https://www.agner.org
@@ -442,8 +443,7 @@
 
 - Core
   - perf-event-open - https://man7.org/linux/man-pages/man2/perf_event_open.2.html
-  - perfomon - https://github.com/intel/perfmon
-  - perfmon2 - https://perfmon2.sourceforge.net
+  - pfm4 - https://github.com/wcohen/libpfm4
   - papi - https://github.com/icl-utk-edu/papi
   - PMU - https://github.com/ARM-software/PMUv3_plugin
   - libpfc - https://github.com/obilaniu/libpfc
