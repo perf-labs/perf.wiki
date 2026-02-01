@@ -94,7 +94,7 @@
   - Micro Benchmarking - https://hpc-wiki.info/hpc/Micro_benchmarking
   - Recording Inferior’s Execution and Replaying It - https://sourceware.org/gdb/current/onlinedocs/gdb.html/Process-Record-and-Replay.html
   - Measuring Workloads With TopLev - https://github.com/andikleen/pmu-tools/wiki/toplev-manual
-  - A CPU research kernel with minimal noise for cycle-by-cycle micro-architectural introspection - https://gamozolabs.github.io/metrology/2019/08/19/sushi_roll.html
+  - `cycle-by-cycle` micro-architectural introspection - https://gamozolabs.github.io/metrology/2019/08/19/sushi_roll.html
 
 - Guides
   - Low Latency Tuning Guide - https://rigtorp.se/low-latency-guide
@@ -378,6 +378,10 @@
   - llvm-exegesis - https://llvm.org/docs/CommandGuide/llvm-exegesis.html
   - nvbench - https://github.com/NVIDIA/nvbench
 
+- Instrumentation
+  - https://dynamorio.org / https://github.com/DynamoRIO/dynamorio
+  - https://software.intel.com/sites/landingpage/pintool / https://www.intel.com/content/www/us/en/developer/articles/tool/pin-a-dynamic-binary-instrumentation-tool.html
+
 - Profilers
   - linux-perf - https://perf.wiki.kernel.org
   - intel-vtune - https://www.intel.com/content/www/us/en/docs/vtune-profiler
@@ -416,6 +420,7 @@
   - compiler-explorer - https://compiler-explorer.com [^1]
   - flamegraph - https://github.com/brendangregg/FlameGraph, https://flamegraph.com [^1]
   - asm control-flow-graph - https://marioslab.io/projects/cfg [^1]
+  - cache explorer - https://github.com/AveryClapp/Cache-Explorer
   - flamelens - https://github.com/YS-L/flamelens
   - perfetto - https://perfetto.dev [^1]
   - speedscope - https://github.com/jlfwong/speedscope [^1]
