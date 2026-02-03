@@ -47,7 +47,7 @@
   - Core To Core Latency - https://github.com/nviennot/core-to-core-latency
   - Operation Costs in CPU Clock Cycles - http://ithare.com/infographics-operation-costs-in-cpu-clock-cycles
   - Microprocessor Trend Data - https://github.com/karlrupp/microprocessor-trend-data
-  - Microarchitecture Metrics - https://dougallj.github.io/applecpu/firestorm.html
+  - Micro-architecture Metrics - https://dougallj.github.io/applecpu/firestorm.html
   - Top-Down Metrics - https://github.com/intel/perfmon/blob/main/TMA_Metrics-full.xlsx
   - Performance Monitoring Events - https://perfmon-events.intel.com
   - Performance Monitor Counters - https://www.amd.com/content/dam/amd/en/documents/epyc-technical-docs/programmer-references/58550-0.01.pdf
@@ -379,9 +379,11 @@
   - llvm-exegesis - https://llvm.org/docs/CommandGuide/llvm-exegesis.html
   - nvbench - https://github.com/NVIDIA/nvbench
 
-- Instrumentation
-  - https://dynamorio.org / https://github.com/DynamoRIO/dynamorio
-  - https://software.intel.com/sites/landingpage/pintool / https://www.intel.com/content/www/us/en/developer/articles/tool/pin-a-dynamic-binary-instrumentation-tool.html
+- Dynamic Instrumentation
+  - DynamoRIO - https://dynamorio.org / https://github.com/DynamoRIO/dynamorio
+  - Pin - A Dynamic Binary Instrumentation Tool - https://www.intel.com/content/www/us/en/developer/articles/tool/pin-a-dynamic-binary-instrumentation-tool.html
+  - QuarkslaB Dynamic binary Instrumentation - https://qbdi.quarkslab.com
+  - Valgrind Lackey - https://valgrind.org/docs/manual/lk-manual.html
 
 - Profilers
   - linux-perf - https://perf.wiki.kernel.org
