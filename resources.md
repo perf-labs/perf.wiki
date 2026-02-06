@@ -115,6 +115,7 @@
   - Bit Twiddling Hacks - https://graphics.stanford.edu/~seander/bithacks.html
   - C/C++11 mappings to processors - https://www.cl.cam.ac.uk/~pes20/cpp/cpp0xmappings.html
   - ELF Format - https://gist.github.com/x0nu11byt3/bcb35c3de461e5fb66173071a2379779
+  - Switch lowering in GCC - https://xoranth.net/gcc-switch
   - `hotpachable` functions - https://github.com/google/orbit/wiki/Support-for-dynamically-instrumenting-hotpachable-functions
   - ```sh
     # System topology (apt install hwloc)
@@ -455,6 +456,7 @@
   - pfm4 - https://github.com/wcohen/libpfm4
   - papi - https://github.com/icl-utk-edu/papi
   - PMU - https://github.com/ARM-software/PMUv3_plugin
+  - hwloc - https://www.open-mpi.org/projects/hwloc
   - libpfc - https://github.com/obilaniu/libpfc
   - intel-pt - https://github.com/intel/libipt
   - llvm-dev - https://llvm.org
