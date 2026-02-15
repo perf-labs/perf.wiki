@@ -416,7 +416,7 @@
   - sysprof - https://www.sysprof.com
 
 - Analyzers
-  - llvm-mca - https://llvm.org/docs/CommandGuide/llvm-mca.html
+  - llvm-mca - https://llvm.org/docs/CommandGuide/llvm-mca.html, https://github.com/securesystemslab/LLVM-MCA-Daemon
   - osaca - https://github.com/RRZE-HPC/OSACA
   - uica - https://uica.uops.info
   - kcachegrind - https://kcachegrind.sourceforge.net/html/Home.html
