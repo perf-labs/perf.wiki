@@ -51,6 +51,7 @@
   - Top-Down Metrics - https://github.com/intel/perfmon/blob/main/TMA_Metrics-full.xlsx
   - Performance Monitoring Events - https://perfmon-events.intel.com
   - Performance Monitor Counters - https://www.amd.com/content/dam/amd/en/documents/epyc-technical-docs/programmer-references/58550-0.01.pdf
+  - Measuring Reorder Buffer Capacity - https://blog.stuffedcow.net/2013/05/measuring-rob-capacity/
 
 - Info
   - Instruction Reference - https://www.felixcloutier.com/x86
