@@ -132,6 +132,9 @@
     # Numa nodes
     lscpu | grep -E ^NUMA
 
+    # Topology
+    lscpu -e
+
     # Huge pages
     cat /proc/meminfo | grep -i huge
     ```
