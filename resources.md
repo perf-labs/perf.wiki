@@ -204,6 +204,7 @@
 - Tutorials
   - Performance Ninja Class - https://github.com/dendibakh/perf-ninja
   - Hardware Effects - https://github.com/Kobzol/hardware-effects
+  - Write C. Understand the CPU - https://www.leetcpu.com
   - Performance Speed Limits - https://travisdowns.github.io/blog/2019/06/11/speed-limits.html
   - Performance Tuning - https://github.com/NAThompson/performance_tuning_tutorial
   - Mastering C++ with Google Benchmark - https://ashvardanian.com/posts/google-benchmark
